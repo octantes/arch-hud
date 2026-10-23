@@ -2,4 +2,4 @@
 
 cd ~
 cd .config/mclauncher/
-bash prism-launcher.sh
+exec ./PrismLauncher "$@"

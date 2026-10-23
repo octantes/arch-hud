@@ -8,9 +8,9 @@ cp ~/.bashrc    /home/cadenas/.arch/
 cp ~/.dircolors /home/cadenas/.arch/
 cp ~/.xinitrc   /home/cadenas/.arch/
 
-bash export-b-nvim.sh     # B
-bash export-c-pipewire.sh # C
-bash export-d-dunst.sh    # D
-bash export-f-arch.sh     # 01
-bash export-g-obs.sh      # 02
-bash export-h-havitat.sh  # 03
+bash export-a-nvim.sh     # a
+bash export-b-pipewire.sh # b
+bash export-c-dunst.sh    # c
+bash export-d-arch.sh     # 01
+bash export-e-obs.sh      # 02
+bash export-f-havitat.sh  # 03

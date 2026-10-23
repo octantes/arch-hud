@@ -23,7 +23,6 @@ autorandr --change workstation                                                  
 
 dunst &                                                                                 # init notification manager
 dwmblocks &                                                                             # init statusbar commands
-router-alertd &                                                                         # relay router alerts to dunst
 
 # init dwm infinite loop with lock file
 
