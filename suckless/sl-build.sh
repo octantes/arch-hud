@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 
-targets="dmenu dwm blocks st surf tabbed"
+targets="dmenu dwm blocks st tabbed"
 
 for t in $targets; do
     if [ -d "$t" ]; then

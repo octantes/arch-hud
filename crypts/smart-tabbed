@@ -26,9 +26,7 @@ focused_cwd() {
 
 if [ -n "$win" ] && xprop -id "$win" 2>/dev/null | grep -q '"tabbed"'; then
 
-  if [ "$prog" = surf ]; then
-    exec /home/kaste/.arch/crypts/launch-bb.sh "$win"
-  elif [ "$prog" = st ]; then
+  if [ "$prog" = st ]; then
     cwd=$(focused_cwd)
     if [ -n "$cwd" ]; then
       exec st -w "$win" -d "$cwd"
@@ -41,9 +39,7 @@ if [ -n "$win" ] && xprop -id "$win" 2>/dev/null | grep -q '"tabbed"'; then
 
 else
 
-  if [ "$prog" = surf ]; then
-    exec /home/kaste/.arch/crypts/launch-bb.sh "$win"
-  elif [ "$prog" = st ]; then
+  if [ "$prog" = st ]; then
     cwd=$(focused_cwd)
     if [ -n "$cwd" ]; then
       exec tabbed -c -r 2 st -w '' -d "$cwd"

@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 
 export PATH="/home/cadenas/.arch/crypts:$PATH"                                          # set script directory
-export WEBKIT_DISABLE_COMPOSITING_MODE=1                                                # disable compositing for surf
 export XCURSOR_SIZE=8                                                                   # set cursor size for x11
 export XDG_CURRENT_DESKTOP=GNOME                                                        # set gtk backend
 

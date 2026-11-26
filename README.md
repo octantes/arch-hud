@@ -32,11 +32,6 @@ To install just go into each directory and sudo make clean install (script pendi
 - [specify opening working dir](https://st.suckless.org/patches/workingdir/)
 - [open a new terminal in current working directory](https://st.suckless.org/patches/newterm/)
 
-### [surf](https://surf.suckless.org/) - minimal browser
-- [homepage](https://surf.suckless.org/patches/homepage/)
-- [short title for tabs](https://surf.suckless.org/patches/short-title/)
-- [websearch keymap](https://surf.suckless.org/patches/web-search/)
-
 ### [tabbed](https://tools.suckless.org/tabbed/) - tab builder
 - [drag tabs left or right](https://tools.suckless.org/tabbed/patches/drag/)
 - [clamp large tab numbers](https://tools.suckless.org/tabbed/patches/move-clamped/)
@@ -68,7 +63,7 @@ To install just go into each directory and sudo make clean install (script pendi
 | WIN + M              | pastes text from clipboard              | over text     | st     |
 | WIN + Q              | spawns tabbed or tab with nvim          | over tabbed   | dwm    |
 | WIN + W              | spawns tabbed or tab with ranger        | over tabbed   | dwm    |
-| WIN + E              | spawns tabbed or tab with surf          | over tabbed   | dwm    |
+| WIN + E              | opens chromium browser                  | anywhere      | dwm    |
 | WIN + R              | spawns tabbed or tab                    | over tabbed   | dwm    |
 | WIN + A              | changes to tiled layout                 | anywhere      | dwm    |
 | WIN + S              | changes to floating layout              | anywhere      | dwm    |
@@ -97,22 +92,3 @@ To install just go into each directory and sudo make clean install (script pendi
 | CONTROL + J          | moves current tab to left               | over tabbed   | tabbed |
 | CONTROL + K          | moves current tab to right              | over tabbed   | tabbed |
 | CONTROL + L          | changes to right tab                    | over tabbed   | tabbed |
-| CONTROL + SHIFT + Q  | opens go to url prompt                  | over surf     | surf   |
-| CONTROL + SHIFT + W  | opens web search prompt                 | over surf     | surf   |
-| CONTROL + SHIFT + E  | opens find text prompt                  | over surf     | surf   |
-| CONTROL + SHIFT + R  | reloads the current page                | over surf     | surf   |
-| CONTROL + SHIFT + A  | switch to next find result              | over surf     | surf   |
-| CONTROL + SHIFT + S  | stops current page load                 | over surf     | surf   |
-| CONTROL + SHIFT + D  | resets zoom                             | over surf     | surfd  |
-| CONTROL + SHIFT + F  | switch to previous find result          | over surf     | surf   |
-| CONTROL + SHIFT + Y  | navigates backwards in history          | over surf     | surf   |
-| CONTROL + SHIFT + U  | zooms page out                          | over surf     | surf   |
-| CONTROL + SHIFT + I  | zooms page in                           | over surf     | surf   |
-| CONTROL + SHIFT + O  | navigates forwards in history           | over surf     | surf   |
-| CONTROL + SHIFT + H  | decreases horizontal scroll             | over surf     | surf   |
-| CONTROL + SHIFT + J  | decreases vertical scroll               | over surf     | surf   |
-| CONTROL + SHIFT + K  | increases vertical scroll               | over surf     | surf   |
-| CONTROL + SHIFT + L  | increases horizontal scroll             | over surf     | surf   |
-| CONTROL + SHIFT + N  | copies selection to clipboard           | over surf     | surf   |
-| CONTROL + SHIFT + M  | pastes into field from clipboard        | over surf     | surf   |
-

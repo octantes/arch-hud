@@ -55,7 +55,7 @@ static const char        *tabtermcmd[]   = { "tabbed", "-c", "-r", "2", "st", "-
 static const char        *smartnvim[]   = { "smart-tabbed", "nvim",                   NULL };
 static const char        *smartranger[] = { "smart-tabbed", "ranger",                 NULL };
 static const char        *smartterm[]   = { "smart-tabbed", "st",                     NULL };
-static const char        *smartsurf[]   = { "smart-tabbed", "surf",                   NULL };
+static const char        *browsercmd[]  = { "chromium",                               NULL };
 
 static void togglegaps(const Arg *arg) {
 
@@ -81,7 +81,7 @@ static const Key keys[] = {
 
 	{ MODKEY,                       XK_q,         spawn,          {.v = smartnvim}     },
 	{ MODKEY,                       XK_w,         spawn,          {.v = smartranger}   },
-	{ MODKEY,                       XK_e,         spawn,          {.v = smartsurf}     },
+	{ MODKEY,                       XK_e,         spawn,          {.v = browsercmd}    },
 	{ MODKEY,                       XK_r,         spawn,          {.v = smartterm}     },
 
 	{ MODKEY,                       XK_a,         setlayout,      {.v = &layouts[0]}   },
